@@ -1,0 +1,18 @@
+<!--
+  Header template part for KD Portfolio Block Theme. Provides a skip link and
+  navigation. The Group block ensures spacing and full-width layout.
+-->
+<!-- wp:group {"tagName":"div","layout":{"inherit":true}} -->
+<div class="wp-block-group">
+  <!-- Skip link for accessibility -->
+  <a class="skip-link screen-reader-text" href="#main">Skip to content</a>
+
+  <!-- Site branding and navigation container -->
+  <!-- wp:group {"tagName":"div","style":{"spacing":{"padding":{"top":"var(--wp--preset--spacing--s)","bottom":"var(--wp--preset--spacing--s)"}}},"layout":{"type":"flex","justifyContent":"space-between","alignItems":"center"},"className":"header-inner"} -->
+  <div class="wp-block-group header-inner" style="padding-top:var(--wp--preset--spacing--s);padding-bottom:var(--wp--preset--spacing--s)">
+    <!-- wp:site-title {"level":1} /-->
+    <!-- wp:navigation {"layout":{"type":"flex","justifyContent":"flex-end"},"style":{"typography":{"fontSize":"1rem"}}} /-->
+  </div>
+  <!-- /wp:group -->
+</div>
+<!-- /wp:group -->

@@ -1,0 +1,10 @@
+.DS_Store
+*.zip
+node_modules/
+.sass-cache/
+vendor/
+# IDE/editor
+.vscode/
+.idea/
+# macOS metadata
+._*
